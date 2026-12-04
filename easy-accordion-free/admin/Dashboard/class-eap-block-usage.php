@@ -687,7 +687,6 @@ if ( ! class_exists( 'EAP_Block_Usage' ) ) {
 					'numberposts'            => self::MAX_POSTS,
 					'orderby'                => 'modified',
 					'order'                  => 'DESC',
-					'suppress_filters'       => true,
 					'update_post_term_cache' => false,
 				)
 			);

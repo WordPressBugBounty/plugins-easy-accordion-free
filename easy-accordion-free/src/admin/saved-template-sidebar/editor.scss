@@ -3,6 +3,10 @@
 	flex-direction: column;
 }
 .speap-shortcode-portal {
+	// Match the core sidebar width so a long shortcode or title cannot widen the sidebar (WP 7.2).
+	width: 280px;
+	max-width: 100%;
+	box-sizing: border-box;
 	background: #fff;
 	border-bottom: 1px solid #ccc;
 	flex-shrink: 0;

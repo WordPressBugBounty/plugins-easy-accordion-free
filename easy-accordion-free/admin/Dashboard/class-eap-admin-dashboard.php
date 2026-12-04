@@ -285,7 +285,7 @@ if ( ! class_exists( 'Eab_Admin_Dashboard' ) ) {
 								'rating'            => $pl['rating'],
 								'num_ratings'       => $pl['num_ratings'],
 								'short_description' => $pl['short_description'],
-								'icons'             => $pl['icons']['2x'],
+								'icons'             => $pl['icons']['2x'] ?? $pl['icons']['1x'] ?? '',
 							);
 						}
 					}

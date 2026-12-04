@@ -39,7 +39,7 @@ const GetHelpItems = [
 	{
 		title: __("Technical Support", "easy-accordion-free"),
 		Icon: TechSupport,
-		link: "https://shapedplugin.com/create-new-ticket/",
+		link: "https://wordpress.org/support/plugin/easy-accordion-free/",
 	},
 	{
 		title: __("Setup Wizard", "easy-accordion-free"),

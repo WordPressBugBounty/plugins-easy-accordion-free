@@ -149,7 +149,7 @@ SP_EAP::createSection(
 				'type'    => 'heading',
 				'image'   => SP_EA_URL . 'admin/img/ea-logo.svg',
 				'after'   => '<i class="fa fa-life-ring"></i> Support',
-				'link'    => 'https://shapedplugin.com/support/?user=lite',
+				'link'    => 'https://wordpress.org/support/plugin/easy-accordion-free/',
 				'class'   => 'eap-admin-header',
 				'version' => SP_EA_VERSION,
 			),
