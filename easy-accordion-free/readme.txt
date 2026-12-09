@@ -4,7 +4,7 @@ Tags: faq, accordion blocks, image accordion, product faq, category menu accordi
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.2.2
+Stable tag: 3.2.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ AI-Powered FAQ Generator. Gutenberg FAQ & Accordion Blocks, Image Accordion, Acc
 🚀 Explore Powerful [**15+ FAQ & Accordion Blocks**](https://easyaccordion.io/blocks/)  
 📚 Start with [**200+ Ready FAQ & Accordion Patterns**](https://easyaccordion.io/patterns/)
 🌐 Visit the Official Website [**Easy Accordion**](https://easyaccordion.io/)
-❤️ 182+ ⭐⭐⭐⭐⭐ Reviews & 4.9/5 Happiness Rating on [**Trustpilot**](https://www.trustpilot.com/review/shapedplugin.com)
+❤️ 182 ⭐⭐⭐⭐⭐ Reviews & 4.9/5 Happiness Rating on [**Trustpilot**](https://www.trustpilot.com/review/shapedplugin.com)
 
 Create beautiful, responsive FAQs and stylish accordions in minutes with **Easy Accordion**, the most popular WordPress FAQ & Accordion Builder – in 3 simple steps:  
 
@@ -339,6 +339,9 @@ clicking "Install Now" and then "Activate".
 
 
 == Changelog ==
+
+= Version 3.2.3 - Dec 09, 2026 =
+* Fixed: Links in accordion item content lost their https: and gained extra quotes after saving in WordPress 7.2.
 
 = Version 3.2.2 - Dec 04, 2026 =
 * Improved: The Support and Get Help links now open the plugin's WordPress.org support forum.

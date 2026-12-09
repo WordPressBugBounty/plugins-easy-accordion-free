@@ -398,8 +398,10 @@ if ( ! class_exists( 'SP_EAP_Metabox' ) ) {
 
 			// XSS ok.
 			// No worries, This "POST" requests is sanitizing in the below foreach.
+			// Unslash before sanitizing: since WordPress 7.2, wp_kses() no longer strips the slash from \" inside a tag,
+			// so slashed HTML turned href="https://..." into href="//...&quot;" (and more &quot; on every save).
 			// @codingStandardsIgnoreLine
-			$request = ( ! empty( $_POST[ $this->unique ] ) ) ? $_POST[ $this->unique ] : array();
+			$request = ( ! empty( $_POST[ $this->unique ] ) ) ? wp_unslash( $_POST[ $this->unique ] ) : array();
 			if ( ! empty( $request ) ) {
 				foreach ( $this->sections as $section ) {
 					if ( ! empty( $section['fields'] ) ) {
@@ -424,15 +426,16 @@ if ( ! class_exists( 'SP_EAP_Metabox' ) ) {
 					delete_post_meta( $post_id, $this->unique );
 				}
 			} else {
+				// update_post_meta() unslashes what it is given, and the data is already unslashed above.
 				if ( 'serialize' !== $this->args['data_type'] ) {
 					foreach ( $data as $key => $value ) {
-						update_post_meta( $post_id, $key, $value );
+						update_post_meta( $post_id, $key, wp_slash( $value ) );
 					}
 				} else {
-					update_post_meta( $post_id, $this->unique, $data );
+					update_post_meta( $post_id, $this->unique, wp_slash( $data ) );
 				}
 				if ( ! empty( $errors ) ) {
-					update_post_meta( $post_id, '_eapro_errors_' . $this->unique, $errors );
+					update_post_meta( $post_id, '_eapro_errors_' . $this->unique, wp_slash( $errors ) );
 				}
 			}
 
